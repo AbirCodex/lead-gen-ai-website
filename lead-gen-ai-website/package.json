@@ -1,0 +1,36 @@
+{
+  "name": "lead-gen-ai-website",
+  "version": "1.0.0",
+  "description": "A lead generation website utilizing AI features to enhance conversion rates.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "latest",
+    "postcss": "latest",
+    "autoprefixer": "latest",
+    "framer-motion": "latest",
+    "axios": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest"
+  },
+  "keywords": [
+    "lead generation",
+    "AI",
+    "Next.js",
+    "React",
+    "conversion"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
